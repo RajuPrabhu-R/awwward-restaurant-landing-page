@@ -308,10 +308,10 @@ body {
 
 @keyframe animate{
   0%{
-     translateY(0px);
+     translateY: 0px;
    }
   100%{ 
-     translateY(20px);
+     translateY: 20px;
   }
 }
 
